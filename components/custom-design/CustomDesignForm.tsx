@@ -331,8 +331,8 @@ export default function CustomDesignForm() {
               </FormLabel>
               <Select onValueChange={field.onChange} defaultValue={field.value}>
                 <FormControl>
-                  <SelectTrigger className="w-full p-5">
-                    <Calendar className="mr-2 h-4 w-4 text-primary" />
+                  <SelectTrigger className="w-full p-3 sm:p-4 text-sm sm:text-base">
+                    <Calendar className="mr-2 h-4 w-4 text-primary shrink-0" />
                     <SelectValue placeholder={t("form.selectOccasion")} />
                   </SelectTrigger>
                 </FormControl>
