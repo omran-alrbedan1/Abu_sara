@@ -130,17 +130,17 @@ export default function CustomDesignForm() {
     <Form {...form}>
       <form
         onSubmit={form.handleSubmit(onSubmit)}
-        className="grid gap-4 sm:gap-5 border border-gray-200 bg-white p-4 sm:p-6 shadow-sm md:grid-cols-2 md:gap-5 md:p-10"
+        className="grid gap-4 sm:gap-5 border border-gray-200 bg-white p-4 sm:p-6 md:p-8 lg:p-10 shadow-sm grid-cols-1 md:grid-cols-2"
       >
         {/* Full Name - Required */}
         <FormField
           control={form.control}
           name="fullName"
           render={({ field, fieldState }) => (
-            <FormItem className="space-y-2">
+            <FormItem className="space-y-1.5 sm:space-y-2">
               <FormLabel 
                 htmlFor={field.name}
-                className="text-xs uppercase tracking-[0.25em] text-gray-500"
+                className="text-xs uppercase tracking-[0.25em] text-gray-500 block"
               >
                 {t("form.fullName")}
                 <span className="text-primary ml-1">*</span>
@@ -153,7 +153,7 @@ export default function CustomDesignForm() {
                     id={field.name}
                     type="text"
                     placeholder={t("form.fullNamePlaceholder")}
-                    className="pl-10 ltr:pl-10 rtl:pl-16 p-3 sm:p-4 text-sm sm:text-base"
+                    className="pl-10 ltr:pl-10 rtl:pr-10 p-3 sm:p-5 text-sm sm:text-base"
                     aria-invalid={fieldState.invalid}
                     aria-describedby={fieldState.error ? `${field.name}-error` : undefined}
                   />
@@ -175,10 +175,10 @@ export default function CustomDesignForm() {
           control={form.control}
           name="phone"
           render={({ field, fieldState }) => (
-            <FormItem className="space-y-2">
+            <FormItem className="space-y-1.5 sm:space-y-2">
               <FormLabel 
                 htmlFor={field.name}
-                className="text-xs uppercase tracking-[0.25em] text-gray-500"
+                className="text-xs uppercase tracking-[0.25em] text-gray-500 block"
               >
                 {t("form.phone")}
                 <span className="text-primary ml-1">*</span>
@@ -191,7 +191,7 @@ export default function CustomDesignForm() {
                     id={field.name}
                     type="tel"
                     placeholder={t("form.phonePlaceholder")}
-                    className="pl-10 ltr:pl-10 rtl:pl-16 p-3 sm:p-4 text-sm sm:text-base"
+                    className="pl-10 ltr:pl-10 rtl:pr-10 p-3 sm:p-5 text-sm sm:text-base"
                     aria-invalid={fieldState.invalid}
                     aria-describedby={fieldState.error ? `${field.name}-error` : undefined}
                   />
@@ -213,8 +213,8 @@ export default function CustomDesignForm() {
           control={form.control}
           name="email"
           render={({ field }) => (
-            <FormItem className="space-y-2">
-              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500">
+            <FormItem className="space-y-1.5 sm:space-y-2">
+              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500 block">
                 {t("form.email")}
               </FormLabel>
               <FormControl>
@@ -224,7 +224,7 @@ export default function CustomDesignForm() {
                     {...field}
                     type="email"
                     placeholder={t("form.emailPlaceholder")}
-                    className="pl-10 ltr:pl-10 rtl:pl-16 p-3 sm:p-4 text-sm sm:text-base"
+                    className="pl-10 ltr:pl-10 rtl:pr-10 p-3 sm:p-5 text-sm sm:text-base"
                   />
                 </div>
               </FormControl>
@@ -238,15 +238,15 @@ export default function CustomDesignForm() {
           control={form.control}
           name="jewelryType"
           render={({ field }) => (
-            <FormItem className="space-y-2">
-              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500">
+            <FormItem className="space-y-1.5 sm:space-y-2">
+              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500 block">
                 {t("form.jewelryType")}
                 <span className="text-primary ml-1">*</span>
               </FormLabel>
               <Select onValueChange={field.onChange} defaultValue={field.value}>
                 <FormControl>
-                  <SelectTrigger className="w-full p-5">
-                    <Gem className="mr-2 h-4 w-4 text-primary" />
+                  <SelectTrigger className="w-full p-3 sm:p-5 text-sm sm:text-base">
+                    <Gem className="mr-2 h-4 w-4 text-primary shrink-0" />
                     <SelectValue placeholder={t("form.selectJewelryType")} />
                   </SelectTrigger>
                 </FormControl>
@@ -268,15 +268,15 @@ export default function CustomDesignForm() {
           control={form.control}
           name="goldKarat"
           render={({ field }) => (
-            <FormItem className="space-y-2">
-              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500">
+            <FormItem className="space-y-1.5 sm:space-y-2">
+              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500 block">
                 {t("form.goldKarat")}
                 <span className="text-primary ml-1">*</span>
               </FormLabel>
               <Select onValueChange={field.onChange} defaultValue={field.value}>
                 <FormControl>
-                  <SelectTrigger className="w-full p-5">
-                    <Palette className="mr-2 h-4 w-4 text-primary" />
+                  <SelectTrigger className="w-full p-3 sm:p-5 text-sm sm:text-base">
+                    <Palette className="mr-2 h-4 w-4 text-primary shrink-0" />
                     <SelectValue placeholder={t("form.selectKarat")} />
                   </SelectTrigger>
                 </FormControl>
@@ -296,14 +296,14 @@ export default function CustomDesignForm() {
           control={form.control}
           name="goldColor"
           render={({ field }) => (
-            <FormItem className="space-y-2">
-              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500">
+            <FormItem className="space-y-1.5 sm:space-y-2">
+              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500 block">
                 {t("form.goldColor")}
               </FormLabel>
               <Select onValueChange={field.onChange} defaultValue={field.value}>
                 <FormControl>
-                  <SelectTrigger className="w-full p-5">
-                    <Palette className="mr-2 h-4 w-4 text-primary" />
+                  <SelectTrigger className="w-full p-3 sm:p-5 text-sm sm:text-base">
+                    <Palette className="mr-2 h-4 w-4 text-primary shrink-0" />
                     <SelectValue placeholder={t("form.selectColor")} />
                   </SelectTrigger>
                 </FormControl>
@@ -325,13 +325,13 @@ export default function CustomDesignForm() {
           control={form.control}
           name="occasion"
           render={({ field }) => (
-            <FormItem className="space-y-2">
-              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500">
+            <FormItem className="space-y-1.5 sm:space-y-2">
+              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500 block">
                 {t("form.occasion")}
               </FormLabel>
               <Select onValueChange={field.onChange} defaultValue={field.value}>
                 <FormControl>
-                  <SelectTrigger className="w-full p-3 sm:p-4 text-sm sm:text-base">
+                  <SelectTrigger className="w-full p-3 sm:p-5 text-sm sm:text-base">
                     <Calendar className="mr-2 h-4 w-4 text-primary shrink-0" />
                     <SelectValue placeholder={t("form.selectOccasion")} />
                   </SelectTrigger>
@@ -350,8 +350,8 @@ export default function CustomDesignForm() {
         />
       
         {/* Reference Image - Optional with File Upload */}
-        <div className="space-y-2 col-span-2">
-          <label className="text-xs uppercase tracking-[0.25em] text-gray-500">
+        <div className="space-y-1.5 sm:space-y-2 md:col-span-2">
+          <label className="text-xs uppercase tracking-[0.25em] text-gray-500 block">
             {t("form.reference")}
           </label>
           <FileUpload
@@ -368,17 +368,17 @@ export default function CustomDesignForm() {
           control={form.control}
           name="description"
           render={({ field }) => (
-            <FormItem className="space-y-2 md:col-span-2">
-              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500">
+            <FormItem className="space-y-1.5 sm:space-y-2 md:col-span-2">
+              <FormLabel className="text-xs uppercase tracking-[0.25em] text-gray-500 block">
                 {t("form.description")}
                 <span className="text-primary ml-1">*</span>
               </FormLabel>
               <FormControl>
                 <textarea
                   {...field}
-                  className="w-full border border-gray-300 px-4 py-2 text-sm outline-none focus:border-primary transition-colors min-h-36 resize-vertical"
+                  className="w-full border border-gray-300 px-3 sm:px-4 py-2 sm:py-3 text-sm outline-none focus:border-primary transition-colors min-h-32 sm:min-h-36 resize-vertical"
                   placeholder={t("form.descriptionPlaceholder")}
-                  rows={5}
+                  rows={4}
                 />
               </FormControl>
               <FormMessage className="text-red-500 text-xs mt-1" />
@@ -387,11 +387,11 @@ export default function CustomDesignForm() {
         />
         
         {/* Form Actions */}
-        <div className="md:col-span-2 flex gap-4 items-center">
+        <div className="md:col-span-2 flex flex-col sm:flex-row gap-3 sm:gap-4 items-center">
           <button
             type="submit"
             disabled={isSubmitting}
-            className="inline-flex items-center gap-2 bg-gray-900 hover:bg-gray-800 text-white text-sm font-semibold uppercase tracking-widest px-8 py-3 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gray-900 hover:bg-gray-800 text-white text-sm font-semibold uppercase tracking-widest px-6 sm:px-8 py-3 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
             aria-busy={isSubmitting}
           >
             <Gem className="w-4 h-4 text-primary" />
@@ -402,7 +402,7 @@ export default function CustomDesignForm() {
             type="button"
             onClick={handleReset}
             disabled={isSubmitting}
-            className="inline-flex items-center gap-2 border border-gray-300 hover:border-gray-400 text-gray-700 hover:text-gray-900 text-sm font-semibold uppercase tracking-widest px-6 py-3 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-gray-300 hover:border-gray-400 text-gray-700 hover:text-gray-900 text-sm font-semibold uppercase tracking-widest px-4 sm:px-6 py-3 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
           >
             {t("form.reset")}
           </button>
