@@ -130,7 +130,7 @@ export default function CustomDesignForm() {
     <Form {...form}>
       <form
         onSubmit={form.handleSubmit(onSubmit)}
-        className="grid gap-5 border border-gray-200 bg-white p-6 shadow-sm md:grid-cols-2 md:p-10"
+        className="grid gap-4 sm:gap-5 border border-gray-200 bg-white p-4 sm:p-6 shadow-sm md:grid-cols-2 md:gap-5 md:p-10"
       >
         {/* Full Name - Required */}
         <FormField
@@ -153,7 +153,7 @@ export default function CustomDesignForm() {
                     id={field.name}
                     type="text"
                     placeholder={t("form.fullNamePlaceholder")}
-                    className="pl-10 ltr:pl-10 rtl:pl-16 p-5"
+                    className="pl-10 ltr:pl-10 rtl:pl-16 p-3 sm:p-4 text-sm sm:text-base"
                     aria-invalid={fieldState.invalid}
                     aria-describedby={fieldState.error ? `${field.name}-error` : undefined}
                   />
@@ -191,7 +191,7 @@ export default function CustomDesignForm() {
                     id={field.name}
                     type="tel"
                     placeholder={t("form.phonePlaceholder")}
-                    className="pl-10 ltr:pl-10 rtl:pl-16 p-5"
+                    className="pl-10 ltr:pl-10 rtl:pl-16 p-3 sm:p-4 text-sm sm:text-base"
                     aria-invalid={fieldState.invalid}
                     aria-describedby={fieldState.error ? `${field.name}-error` : undefined}
                   />
@@ -224,7 +224,7 @@ export default function CustomDesignForm() {
                     {...field}
                     type="email"
                     placeholder={t("form.emailPlaceholder")}
-                    className="pl-10 ltr:pl-10 rtl:pl-16 p-5"
+                    className="pl-10 ltr:pl-10 rtl:pl-16 p-3 sm:p-4 text-sm sm:text-base"
                   />
                 </div>
               </FormControl>
